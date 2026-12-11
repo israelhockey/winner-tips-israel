@@ -2,11 +2,11 @@
  "modelWeight": 0.1,
  "halfLife": 180,
  "temperature": {
-  "football": 0.85,
-  "basketball": 1.45
+  "football": 0.9,
+  "basketball": 1.5
  },
  "leagueWeight": {},
- "updatedAt": "2026-12-04T04:49:24.866Z",
+ "updatedAt": "2026-12-11T06:11:17.426Z",
  "history": [
   {
    "at": "2026-10-24T19:59:55.209Z",
@@ -93,6 +93,26 @@
      "from": 1.25,
      "to": 1.45,
      "games": 403,
+     "why": "our percentages ran too confident"
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11T06:11:17.426Z",
+   "samples": 913,
+   "changes": [
+    {
+     "setting": "confidence (football)",
+     "from": 0.85,
+     "to": 0.9,
+     "games": 462,
+     "why": "our percentages were too timid"
+    },
+    {
+     "setting": "confidence (basketball)",
+     "from": 1.45,
+     "to": 1.5,
+     "games": 451,
      "why": "our percentages ran too confident"
     }
    ]
