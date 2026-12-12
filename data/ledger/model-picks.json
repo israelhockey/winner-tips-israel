@@ -1078,5 +1078,29 @@
   "closingSeenAt": "2026-11-06T11:15:13.171Z",
   "prevHash": "b846d0abee8b1a03c51071af97eba5038f1faf3f054588deb6a123d7618551c8",
   "hash": "3ead20609b96edf57eed775ae15f7da67f853ffb53ab215d577bd75a9f70ae85"
+ },
+ {
+  "id": "M-20261212-01",
+  "lockedAt": "2026-12-12T04:19:52.727Z",
+  "matchId": "of-epl-2026-27-142",
+  "league": "epl",
+  "event": "Hull City v Tottenham Hotspur",
+  "kickoff": "2026-12-12T15:00:00.000Z",
+  "market": "1X2",
+  "line": null,
+  "selection": "1",
+  "label": "Hull City",
+  "odds": 4.1,
+  "p": 0.257,
+  "units": 1,
+  "edge": 0.054,
+  "confidence": 1,
+  "tier": "free",
+  "tipster": "Line Up model",
+  "analysis": "Winner pays 4.10. We make it 26%, a fair price of 3.89: 5% more than it's worth.",
+  "closingOdds": 4.1,
+  "closingSeenAt": "2026-12-12T04:19:52.727Z",
+  "prevHash": "3ead20609b96edf57eed775ae15f7da67f853ffb53ab215d577bd75a9f70ae85",
+  "hash": "76d75261a8f03be3b6d1b3c77b1969c9483c3827bb8a00a280d95a9384693e1b"
  }
 ]
