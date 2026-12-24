@@ -6,7 +6,7 @@
   "basketball": 1.5
  },
  "leagueWeight": {},
- "updatedAt": "2026-12-17T20:02:03.800Z",
+ "updatedAt": "2026-12-24T10:54:57.659Z",
  "history": [
   {
    "at": "2026-10-24T19:59:55.209Z",
@@ -129,6 +129,11 @@
      "why": "our percentages were too timid"
     }
    ]
+  },
+  {
+   "at": "2026-12-24T10:54:57.659Z",
+   "samples": 1281,
+   "changes": []
   }
  ]
 }
