@@ -3,10 +3,10 @@
  "halfLife": 180,
  "temperature": {
   "football": 1,
-  "basketball": 1.5
+  "basketball": 1.4
  },
  "leagueWeight": {},
- "updatedAt": "2026-12-24T10:54:57.659Z",
+ "updatedAt": "2026-12-30T23:55:10.748Z",
  "history": [
   {
    "at": "2026-10-24T19:59:55.209Z",
@@ -134,6 +134,19 @@
    "at": "2026-12-24T10:54:57.659Z",
    "samples": 1281,
    "changes": []
+  },
+  {
+   "at": "2026-12-30T23:55:10.748Z",
+   "samples": 1341,
+   "changes": [
+    {
+     "setting": "confidence (basketball)",
+     "from": 1.5,
+     "to": 1.4,
+     "games": 652,
+     "why": "our percentages ran too confident"
+    }
+   ]
   }
  ]
 }
